@@ -6,7 +6,7 @@ The hard part will be getting a hosted Mac server that will receive an unsigned 
 
 ### Plan A
 
-Apply to the Open Source program from [MacStadium](https://www.macstadium.com/), which offers [free Mac hosting for open-source projects](https://www.macstadium.com/opensource), but [there are some catches](https://www.macstadium.com/opensource#so:~:text=So%20what%E2%80%99s%20the%20catch%3F).
+Apply to the Open Source program from [MacStadium](https://www.macstadium.com/), which offers [free Mac hosting for open-source projects](https://www.macstadium.com/opensource), but [there are some catches](https://www.macstadium.com/opensource#so:~:text=So%20what%E2%80%99s%20the%20catch%3F). Meaning this project will need to mature more before that happens.
 
 ### Plan B (less desirable, but should work)
 
