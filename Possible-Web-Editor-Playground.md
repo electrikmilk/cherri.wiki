@@ -14,4 +14,4 @@ Pay for some kind of expensive Mac hosting (expensive for hosting) from the smal
 
 ---
 
-Either way, I really believe that a web editor or playground is the right way to go to get non-technical people interested in the project or make it easier to get interested in the project.
+Either way, I really believe that a web editor or playground is the right way to go to get non-technical people interested in the project or make it easier to get interested in the project. Please reach out if you have any ideas about this.
