@@ -12,7 +12,7 @@ macOS, it will then be synced to your iPhone or iPad, etc.
 
 You can only run the `shortcuts` binary on macOS (as it likely relies on [Darwin](https://en.wikipedia.org/wiki/Darwin_(operating_system)) syscalls.
 
-I don't want someone to get confused and think Shortcuts compiled using Cherri on other platforms will run on their Mac or iOS device. However, you can build the compiler for your platform and use the `--unsigned` (or `-u` for short) to skip signing the compiled Shortcut, but the compiled Shortcut will not run on iOS or macOS, obviously. The compiler currently only supports Unix-like systems.
+Is it possible? Yes. However, I don't want someone to get confused and think Shortcuts compiled using Cherri on other platforms will run on their Mac or iOS device. You can still build the compiler on any platform Go will compile to of course and use the `--unsigned` (or `-u` for short) to skip signing the compiled Shortcut, but the compiled Shortcut will not run on iOS or macOS, obviously. The compiler currently only supports Unix-like systems.
 
 ---
 
