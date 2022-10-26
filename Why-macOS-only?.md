@@ -1,6 +1,6 @@
 Since iOS 15 and macOS Monterey, Shortcuts must be signed to be imported on iOS and macOS.
 
-You can only sign Shortcuts using the `shortcuts` binary on macOS (as it likely relies on [Darwin](https://en.wikipedia.org/wiki/Darwin_(operating_system)) syscalls), which since iOS 15 and macOS Monterey,
+You can only sign Shortcuts using the `shortcuts` binary on macOS, which since iOS 15 and macOS Monterey,
 is a requirement to make them valid Shortcuts that macOS and iOS will run.
 
 I am planning to make a web editor once the compiler matures a little more that will turn out valid Shortcuts.
@@ -10,7 +10,9 @@ macOS, it will then be synced to your iPhone or iPad, etc.
 
 ## Other *nix systems or WSL?
 
-As it stands, I don't want someone to get confused and think Shortcuts compiled using Cherri on other platforms will run on their Mac or iOS device. However, you can build the compiler for your platform and use the `--unsigned` (or `-u` for short) to skip signing the compiled Shortcut, but the compiled Shortcut will not run on iOS or macOS, obviously. The compiler currently only supports Unix-like systems.
+You can only run the `shortcuts` binary on macOS (as it likely relies on [Darwin](https://en.wikipedia.org/wiki/Darwin_(operating_system)) syscalls.
+
+I don't want someone to get confused and think Shortcuts compiled using Cherri on other platforms will run on their Mac or iOS device. However, you can build the compiler for your platform and use the `--unsigned` (or `-u` for short) to skip signing the compiled Shortcut, but the compiled Shortcut will not run on iOS or macOS, obviously. The compiler currently only supports Unix-like systems.
 
 ---
 
