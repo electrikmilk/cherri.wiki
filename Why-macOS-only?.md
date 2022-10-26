@@ -1,12 +1,11 @@
-Since iOS 15 and macOS Monterey, Shortcuts must be signed to be imported on iOS and macOS.
+Since iOS 15 and macOS Monterey, Shortcuts must be signed to be imported and run on iOS and macOS.
 
-You can only sign Shortcuts using the `shortcuts` binary on macOS, which since iOS 15 and macOS Monterey,
-is a requirement to make them valid Shortcuts that macOS and iOS will run.
-
-I am planning to make a web editor once the compiler matures a little more that will turn out valid Shortcuts.
+You can only sign Shortcuts using the `shortcuts` binary on macOS.
 
 Mac Shortcuts are synced to iCloud and therefore synced to all of your other devices, so once a Shortcut is imported on
 macOS, it will then be synced to your iPhone or iPad, etc.
+
+However, I am planning to make a web editor, once the compiler matures a little more, that will turn out valid Shortcuts.
 
 ## Other *nix systems or WSL?
 
