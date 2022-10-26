@@ -10,7 +10,7 @@ macOS, it will then be synced to your iPhone or iPad, etc.
 
 ## Other *nix systems or WSL?
 
-You can only run the `shortcuts` binary on macOS (as it likely relies on [Darwin](https://en.wikipedia.org/wiki/Darwin_(operating_system)) syscalls.
+You can only run the `shortcuts` binary on macOS (as it likely relies on [Darwin](https://en.wikipedia.org/wiki/Darwin_(operating_system)) syscalls).
 
 Is it possible to build and run on other platforms? Yes, you can still build the compiler on any platform Go will compile to of course.
 
