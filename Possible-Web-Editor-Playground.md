@@ -17,5 +17,3 @@ Pay for some kind of expensive Mac hosting (expensive for hosting) from the smal
 Either way, I really believe that a web editor or playground is the right way to go to get non-technical people interested in the project or make it easier to get interested in the project.
 
 I really like what the [ScPL editor](https://editor.scpl.dev) did, so much so that I had some minor involvement in it. However, it doesn’t support Shortcuts past iOS 13. I think making the editor cross-platform and not iOS only is the best way to go.
-
-Please reach out if you have any ideas about this.
