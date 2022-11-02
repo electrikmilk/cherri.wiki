@@ -29,7 +29,7 @@ programming language or otherwise is getting harder and harder to do on iOS with
 Shortcuts can now do some very scary things, and I think Apple wants to make sure the Shortcuts ecosystem stays within
 the Apple ecosystem, especially since it now has also found a home on macOS and you can run shell scripts (D:).
 
-## Why no iOS app?
+### Why no iOS app?
 
 Let's face it, programming on a smartphone sucks, the most comfortable you will get is a tablet version of a Shortcut
 programming language app with a Bluetooth keyboard and that's just sad. However, I am hoping to make a web editor
