@@ -12,6 +12,10 @@ Apply to the Open Source program from [MacStadium](https://www.macstadium.com/),
 
 Pay for some kind of expensive Mac hosting (expensive for hosting) from the small number of cheap Mac hosting options.
 
+### Plan C?
+
+[Darling](https://github.com/darlinghq/darling)?
+
 ---
 
 Either way, I really believe that a web editor or playground is the right way to go to get non-technical people interested in using the language, as then anyone with a web browser could use it.
