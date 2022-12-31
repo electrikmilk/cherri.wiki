@@ -1,4 +1,4 @@
-Currently, there is a playground at [playground.cherrilang.org](https://playground.cherrilang.org/). However, it does not have a Mac signing server yet. I am hoping to eventually host a Mac signing server.
+Currently, there is a way to try-out Cherri on any platform at [playground.cherrilang.org](https://playground.cherrilang.org/). However, it does not have a Mac signing server yet. I am hoping to eventually host a Mac signing server.
 
 ### Plan A: MacStadium Open Source Program
 
