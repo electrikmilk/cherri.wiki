@@ -1,4 +1,10 @@
-I am planning to host a web editor for the Cherri compiler that will turn out valid Shortcuts. 
+## Update
+
+Currently, there is a playground at [playground.cherrilang.org](https://playground.cherrilang.org/). However, it does not have a Mac signing server yet.
+
+----
+
+I am planning to host a web editor for the Cherri compiler that will turn out valid Shortcuts.
 
 Creating a text editor app that then talks to the compiler on the backend and returns the path to download the compiled Shortcut is easy.
 
