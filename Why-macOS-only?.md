@@ -5,7 +5,7 @@ You can only sign Shortcuts using the `shortcuts` binary on macOS.
 Mac Shortcuts are synced to iCloud and therefore synced to all of your other devices, so once a Shortcut is imported on
 macOS, it will then be synced to your iPhone or iPad, etc.
 
-However, I am planning to make a web editor, once the compiler matures a little more, that will turn out valid Shortcuts.
+However, I have made a web editor that lets you play with the Cherri compiler on any platform, but unfortunately it does not yet have a signing server. But I am hoping to do that in the future so it will turn out valid Shortcuts on any platform with a web browser.
 
 ## Other *nix systems or WSL?
 
@@ -13,7 +13,7 @@ You can only run the `shortcuts` binary on macOS (as it likely relies on [Darwin
 
 Is it possible to build and run on other platforms? Yes, you can still build the compiler on any platform Go will compile to of course.
 
-I don't want anyone to get confused and think Shortcuts compiled using Cherri on other platforms will run on their Mac or iOS device, but you can use the `--unsigned` (or `-u` for short) to skip signing the compiled Shortcut if you really need to, but the compiled Shortcut will not run on iOS or macOS, obviously. The compiler currently only supports Unix-like systems.
+I don't want anyone to get confused and think Shortcuts compiled using Cherri on other platforms will run on their Mac or iOS device, but you can use the `--unsigned` (or `-u` for short) to skip signing the compiled Shortcut if you really need to, but the compiled Shortcut will not run on iOS or macOS, obviously. Also, the compiler is currently primarily developed and tested on Unix-like systems.
 
 ---
 
