@@ -1,4 +1,4 @@
-Here is an _idealistic_ roadmap for the project. Anything after task 4 is more of a "would be nice".
+Here is an _idealistic_ roadmap for the project. Everything after task 5 are more of a "would be nice".
 
  - [x] ~~Be able to compile a working shortcut~~
  - [x] ~~Implement most paradigms (if/else, vars, globals, etc.)~~
