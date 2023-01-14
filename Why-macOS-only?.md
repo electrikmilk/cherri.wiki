@@ -41,4 +41,4 @@ the real problem. In my experience, programming on a mobile device is just painf
 Making an iOS app is kind of an expensive pain in the ass in my experience. The developer program is $99/yr, and they
 expect your app to work perfectly 100% of the time and comply perfectly with their guidelines. I understand they have
 their reasons and standards for apps, but as a solo developer, I just prefer not to deal with this. Writing only a
-compiler (at least for now) is much easier in my opinion given that it is very practical to do this on macOS only, and again, web editor will solve this problem eventually.
+compiler (at least for now) is much easier in my opinion given that it is very practical to do this on macOS only, and again, adding a signing server to the web editor will solve this problem eventually.
