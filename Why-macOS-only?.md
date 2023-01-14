@@ -32,8 +32,7 @@ the Apple ecosystem, especially since it now has also found a home on macOS and 
 ### Why no iOS app?
 
 Let's face it, programming on a smartphone sucks, the most comfortable you will get is a tablet version of a Shortcut
-programming language app with a Bluetooth keyboard and that's just sad. However, I am hoping to make a web editor
-that can turn out valid Shortcuts no matter what platform you prefer.
+programming language app with a Bluetooth keyboard and that's just sad.
 
 Either way, that indicates to me that most people would prefer at least a standard desktop display and full-size
 keyboard. Making an app for programming, even if you add helpful keys to the top of the keyboard, is just a bandaid on
