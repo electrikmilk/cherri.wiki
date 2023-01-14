@@ -14,6 +14,6 @@ Pay for **expensive** Mac hosting (expensive for hosting) from the small number 
 
 <s>[Darling](https://github.com/darlinghq/darling)?</s> I tried it, but it currently does not have the ContentKit private framework, and would probably not work for signing shortcuts as iCloud sign-in is needed.
 
-Either way, a web editor or playground is the right way to get non-technical people interested in using the language, as then anyone with a web browser could use it.
+The web editor / playground is the right way to get non-technical people interested in using the language in my opinion over an app, as anyone with a web browser can use it.
 
-I really like what the [ScPL editor](https://editor.scpl.dev) did, so much so that I had some minor involvement in it. However, it doesn’t support Shortcuts past iOS 13. I think making the editor cross-platform and not iOS only is the best way to go.
+I really like what the [ScPL editor](https://editor.scpl.dev) did, so much so that I had some minor involvement in it. However, it doesn’t support Shortcuts past iOS 13.
