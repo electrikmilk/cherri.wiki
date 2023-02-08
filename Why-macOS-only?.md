@@ -9,7 +9,7 @@ However, I have made a [web editor](https://playground.cherrilang.org/) that let
 
 ## Other *nix systems or WSL?
 
-You can only run the `shortcuts` binary on macOS (as it relies on iCloud, and private macOS frameworks and signing).
+You can only run the `shortcuts` binary on macOS as it relies on being signed into iCloud and private macOS frameworks and signing.
 
 Is it possible to build and run on other platforms? Yes, you can still build the compiler on any platform Go will compile to of course.
 
