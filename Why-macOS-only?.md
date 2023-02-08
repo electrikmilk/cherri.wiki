@@ -13,7 +13,7 @@ You can only run the `shortcuts` binary on macOS as it relies on being signed in
 
 Is it possible to build and run on other platforms? Of course, you can still build the compiler on any platform Go will compile on. However, I don't want anyone to get confused and think Shortcuts compiled using Cherri on other platforms will run on their Mac or iOS device, that's why I don't build releases for other platforms. 
 
-If you want to try it on another platform, you can use the `--unsigned` (or `-u` for short) to skip signing the compiled Shortcut if you really need to, but the compiled Shortcut will not run on iOS or macOS. Also, the compiler is currently developed and tested on macOS only, so it will otherwise work best on a Unix-like system that can compile Go code.
+If you want to try it on another platform, you can use the `--unsigned` (or `-u` for short) to skip signing the compiled Shortcut if you really need to, but the compiled Shortcut will not run on iOS or macOS. Also note that the compiler is currently developed and tested on macOS only, so it will otherwise work best on a Unix-like system that can compile Go code.
 
 ---
 
@@ -24,10 +24,10 @@ integrated more and more into iOS itself. It went from being a downloadable app 
 Shortcuts can now do more than ever for better or for worse for Apple.
 
 It's not hard to understand even though it is unfortunate why the experience of making custom Shortcuts using a
-programming language or otherwise is getting harder and harder to do on iOS with every release, [so much so that some projects have been abandoned](https://github.com/gonzula/splash#project-being-archived).
+programming language or otherwise is getting harder and harder to do on iOS with every release (its final blow being signing), so much so that [some projects have been abandoned](https://github.com/gonzula/splash#project-being-archived).
 
-Shortcuts can now do some very scary things, and I think Apple wants to make sure the Shortcuts ecosystem stays within
-the Apple ecosystem, especially since it now has also found a home on macOS and you can run shell scripts (D:).
+Shortcuts can now do some very scary things, and I think Apple wants to make sure the Shortcuts ecosystem not only stays within
+the Apple ecosystem, but also that you can only share Shortcuts using an Apple device, especially since it now has also found a home on macOS on which you can run shell scripts (if the user enables it, but still).
 
 ### Why no iOS app?
 
@@ -41,4 +41,6 @@ the real problem. In my experience, programming on a mobile device is just painf
 Making an iOS app is kind of an expensive pain in the ass in my experience. The developer program is $99/yr, and they
 expect your app to work perfectly 100% of the time and comply perfectly with their guidelines. I understand they have
 their reasons and standards for apps, but as a solo developer, I just prefer not to deal with this. Writing only a
-compiler (at least for now) is much easier in my opinion given that it is very practical to do this on macOS only, and again, adding a signing server to the web editor will solve this problem eventually.
+compiler (at least for now) is much easier in my opinion given that it is very practical to do this on macOS only.
+
+[playground.cherrilang.org](https://playground.cherrilang.org) solves this problem in my opinion since then you can use it on any platform you prefer that has a web browser, especially once it has a signing server, then the problem will truly be solved.
