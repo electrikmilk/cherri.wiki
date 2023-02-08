@@ -1,1 +1,1 @@
-Welcome to the cherri wiki!
+Welcome to the Cherri wiki!
