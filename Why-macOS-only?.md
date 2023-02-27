@@ -7,7 +7,7 @@ macOS, it will then be synced to your iPhone or iPad, etc.
 
 However, I have made a [web editor](https://playground.cherrilang.org/) that lets you play with the Cherri compiler on any platform, but unfortunately, it does not yet have a signing server. But I am hoping to do that in the future so it will turn out valid Shortcuts on any platform with a web browser.
 
-## Other *nix systems or WSL?
+**Why not other *nix systems or WSL?**
 
 You can only run the `shortcuts` binary on macOS as it relies on being signed into iCloud and private macOS frameworks and signing.
 
