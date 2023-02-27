@@ -8,7 +8,7 @@ Apply to the Open Source program from [MacStadium](https://www.macstadium.com/),
 
 Pay for **expensive** Mac hosting (expensive for hosting) from the small number of Mac hosting options.
 
-**This is probably not going to happen.** The reason it's so expensive is that you can't use a VPS server––I have tried. Shortcut signing requires an iCloud sign-in which (unless you wanna jump through a bunch of hoops) requires a legit Mac, so we would need to pay for a dedicated Mac server, which is expensive in the first place for a Linux server, but even more so for a Mac (around $70-100/mo at least).
+**This is probably not going to happen.** The reason it's so expensive is that you can't use a VPS server for signing Shortcuts––I have tried. Shortcut signing requires an iCloud sign-in which (unless you wanna jump through a bunch of hoops) requires a legit Mac, so we would need to pay for a dedicated Mac server, which is expensive in the first place for a Linux server, but even more so for a Mac (around $70-100/mo at least).
 
 ---
 
