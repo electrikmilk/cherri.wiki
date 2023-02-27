@@ -17,7 +17,7 @@ If you want to try it on another platform, you can use the `--unsigned` (or `-u`
 
 ---
 
-## Personal Opinions
+## IMO: Is Apple seem to be locking Shortcuts down?
 
 Since the [Workflow](https://workflow.is/) app was purchased by Apple and rebranded as "Shortcuts", it has been
 integrated more and more into iOS itself. It went from being a downloadable app to a stock app installed by default.
@@ -27,20 +27,19 @@ It's not hard to understand even though it is unfortunate why the experience of 
 programming language or otherwise is getting harder and harder to do on iOS with every release (its final blow being signing), so much so that [some projects have been abandoned](https://github.com/gonzula/splash#project-being-archived).
 
 Shortcuts can now do some very scary things, and I think Apple wants to make sure the Shortcuts ecosystem not only stays within
-the Apple ecosystem, but also that you can only share Shortcuts using an Apple device, especially since it now has also found a home on macOS on which you can run shell scripts (if the user enables it, but still).
+the Apple ecosystem, but also that you can only share Shortcuts using an Apple device, especially since it now has also found a home on macOS where you can run shell scripts (if the user enables it, but still).
 
 ### Why no iOS app?
-
-Let's face it, programming on a smartphone sucks, the most comfortable you will get is a tablet version of a Shortcut
-programming language app with a Bluetooth keyboard and that's just sad.
-
-Either way, that indicates to me that most people would prefer at least a standard desktop display and full-size
-keyboard. Making an app for programming, even if you add helpful keys to the top of the keyboard, is just a bandaid on
-the real problem. In my experience, programming on a mobile device is just painful.
 
 Making an iOS app is kind of an expensive pain in the ass in my experience. The developer program is $99/yr, and they
 expect your app to work perfectly 100% of the time and comply perfectly with their guidelines. I understand they have
 their reasons and standards for apps, but as a solo developer, I just prefer not to deal with this. Writing only a
 compiler (at least for now) is much easier in my opinion given that it is very practical to do this on macOS only.
 
-[playground.cherrilang.org](https://playground.cherrilang.org) solves this problem in my opinion since then you can use it on any platform you prefer that has a web browser, especially once it has a signing server, then the problem will truly be solved.
+Also, programming on a smartphone sucks IMO. The most comfortable you will get is a tablet version of an app with a Bluetooth keyboard, and that's just sad.
+
+Either way, that indicates to me that most people would prefer at least a standard desktop display and full-size
+keyboard. Making an app for programming, even if you add helpful keys to the top of the keyboard, is just a bandaid on
+the real problem. In my experience, programming on a mobile device is just painful.
+
+In my opinion, [playground.cherrilang.org](https://playground.cherrilang.org) solves this problem since then you can use it on any platform you prefer that has a web browser. Unfortunately, it doesn't yet have a Mac signing server, but once it does this problem will truly be solved.
