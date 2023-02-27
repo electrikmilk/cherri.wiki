@@ -17,7 +17,9 @@ If you want to try it on another platform, you can use the `--unsigned` (or `-u`
 
 ---
 
-## IMO: Is Apple seem to be locking Shortcuts down?
+## Personal Opinions
+
+### Is Apple locking Shortcuts down?
 
 Since the [Workflow](https://workflow.is/) app was purchased by Apple and rebranded as "Shortcuts", it has been
 integrated more and more into iOS itself. It went from being a downloadable app to a stock app installed by default.
@@ -29,7 +31,7 @@ programming language or otherwise is getting harder and harder to do on iOS with
 Shortcuts can now do some very scary things, and I think Apple wants to make sure the Shortcuts ecosystem not only stays within
 the Apple ecosystem, but also that you can only share Shortcuts using an Apple device, especially since it now has also found a home on macOS where you can run shell scripts (if the user enables it, but still).
 
-### Why no iOS app?
+#### Why no iOS app?
 
 Making an iOS app is kind of an expensive pain in the ass in my experience. The developer program is $99/yr, and they
 expect your app to work perfectly 100% of the time and comply perfectly with their guidelines. I understand they have
