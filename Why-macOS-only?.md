@@ -13,4 +13,4 @@ You can only run the `shortcuts` binary on macOS as it relies on being signed in
 
 Is it possible to build and run on other platforms? Of course, you can still build the compiler on any platform Go will compile on. However, I don't want anyone to get confused and think Shortcuts compiled using Cherri on other platforms will run on their Mac or iOS device, that's why I don't build releases for other platforms. 
 
-If you want to try it on another platform, you can use the `--unsigned` (or `-u` for short) to skip signing the compiled Shortcut if you really need to, but the compiled Shortcut will not run on iOS or macOS. Also note that the compiler is currently developed and tested on macOS only, so it will otherwise work best on a Unix-like system that can compile Go code.
+If you want to try it on another platform, you can still compile a shortcut, but Cherri will skip signing the compiled Shortcut if you are not running it on macOS. So, the compiled Shortcut will not run on iOS 15+ or macOS 12+. Also note that the compiler is currently developed and tested on macOS only, so it will otherwise work best on a Unix-like system that can compile Go code.
