@@ -2,7 +2,7 @@ Currently, there is a way to try-out Cherri on any platform at [playground.cherr
 
 ### Option 1: MacStadium
 
-They offer bare metal Macs at around $100/mo. I cannot currently justify this cost, but this would be the easiest and most reliable way to accomplish this, just not the cheapest.
+They offer bare metal Macs at around $100/mo. I cannot currently justify this cost, but this would be the easiest and most reliable way to accomplish this, but obviously not the cheapest.
 
 ### Option 2: Docker OS X
 
