@@ -12,8 +12,6 @@ Through a project recommended to me through an issue on this repo, I am currentl
 
 [Shortcut Signing Server](https://github.com/scaxyz/shortcut-signing-server)
 
-—-
-
 ## Emulation?
 
 Shortcut signing requires an iCloud sign-in which (unless you wanna jump through a bunch of hoops) requires a legit Mac.
