@@ -1,18 +1,26 @@
 Currently, there is a way to try-out Cherri on any platform at [playground.cherrilang.org](https://playground.cherrilang.org/). However, it does not have a Mac signing server yet. I am hoping to eventually host a Mac signing server.
 
-### Plan A: MacStadium Open Source Program
+### Option 1: MacStadium
 
-Apply to the Open Source program from [MacStadium](https://www.macstadium.com/), which offers [free Mac hosting for open-source projects](https://www.macstadium.com/opensource), but [there are some catches](https://www.macstadium.com/opensource#so:~:text=So%20what%E2%80%99s%20the%20catch%3F), meaning this project will probably need to mature more before that could happen.
+They offer bare metal Macs at around $100/mo. I cannot currently justify this cost, but this would be the easiest way to accomplish this, but not the cheapest.
 
-### Plan B: Dedicated Hosting
+### Option 2: Docker OS X
 
-Pay for **expensive** Mac hosting (expensive for hosting) from the small number of Mac hosting options.
+Through a project recommended to me through an issue on this repo, I am currently pursuing this route as it would be the cheapest, although not the most reliable, but will likely become so overtime.
 
-**This is probably not going to happen.** The reason it's so expensive is that you can't use a VPS server for signing Shortcuts––I have tried. Shortcut signing requires an iCloud sign-in which (unless you wanna jump through a bunch of hoops) requires a legit Mac, so we would need to pay for a dedicated Mac server, which is expensive in the first place for a Linux server, but even more so for a Mac (around $70-100/mo at least).
+[Docker OS X](https://github.com/sickcodes/Docker-OSX)
 
----
+[Shortcut Signing Server](https://github.com/scaxyz/shortcut-signing-server)
+
+—-
+
+## Emulation?
+
+Shortcut signing requires an iCloud sign-in which (unless you wanna jump through a bunch of hoops) requires a legit Mac.
 
 <s>[Darling](https://github.com/darlinghq/darling)?</s> I tried it, but it currently does not have the ContentKit private framework, and would probably not work for signing shortcuts as iCloud sign-in is needed.
+
+—-
 
 The web editor / playground is the right way to get non-technical people interested in using the language in my opinion over an app, as anyone with a web browser can use it.
 
