@@ -18,7 +18,7 @@ Shortcut signing requires an iCloud sign-in which (unless you wanna jump through
 
 <s>[Darling](https://github.com/darlinghq/darling)?</s> I tried it, but it currently does not have the ContentKit private framework, and would probably not work for signing shortcuts as iCloud sign-in is needed.
 
-—-
+---
 
 The web editor / playground is the right way to get non-technical people interested in using the language in my opinion over an app, as anyone with a web browser can use it.
 
