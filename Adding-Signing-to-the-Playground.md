@@ -8,7 +8,7 @@ They offer bare metal Macs at around $100/mo. I cannot currently justify this co
 
 ### Option 2: Docker OS X
 
-I am currently pursuing this route as it would be the cheapest, although not the most reliable, but will likely become so overtime.
+I am currently pursuing this route as it would be the cheapest, although not the most reliable or easy, but will likely become so overtime.
 
 [Docker OS X](https://github.com/sickcodes/Docker-OSX)
 
