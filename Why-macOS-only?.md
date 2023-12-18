@@ -5,7 +5,7 @@ As far as I am aware, you can only sign Shortcuts using the `shortcuts` binary o
 A benefit is that Mac Shortcuts are synced to iCloud and therefore synced to all of your other devices, so just compile your Shortcut and import it into the Shortcuts app on
 macOS. It will then be synced to your other Apple devices.
 
-However, I have made a [web editor](https://playground.cherrilang.org/) that lets you play with the Cherri compiler on any platform, but unfortunately, it does not yet have a signing server. But I am hoping to figure that out in the future so it will turn out valid Shortcuts on any platform with a web browser, primarily for those looking to write and compile Shortcuts on their iPhone or iPad.
+However, I have made a [Cherri Playground](https://playground.cherrilang.org/) that lets you play with the Cherri compiler on any platform. It has a signing server and will turn out valid Shortcuts on any platform with a web browser, primarily for those looking to write and compile Shortcuts on their iPhone or iPad.
 
 ### Why not other \*nix systems or WSL?
 
